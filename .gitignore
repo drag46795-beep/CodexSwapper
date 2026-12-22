@@ -1,0 +1,34 @@
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# PyInstaller build outputs & temporary specs
+build/
+dist/
+*.spec
+*.manifest
+
+# Local user data & credentials (NEVER commit!)
+auth.json
+*.auth.json
+.codex/
+.codex-accounts/
+usage_cache.json
+meta.json
+settings.json
+last_backup.json
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
