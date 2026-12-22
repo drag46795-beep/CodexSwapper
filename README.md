@@ -6,6 +6,15 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-22C55E?style=flat-square)
 
+## Скачать готовый `.exe`
+
+Не нужно ставить Python — скачай готовый файл из раздела Releases:
+
+- **[Скачать CodexSwapper.exe (v1.0.0)](https://github.com/drag46795-beep/CodexSwapper/releases/download/v1.0.0/CodexSwapper.exe)** (~13 МБ, Windows 10/11)
+- [Все релизы](https://github.com/drag46795-beep/CodexSwapper/releases/latest)
+
+После скачивания просто запусти `CodexSwapper.exe` (требуется Microsoft Edge WebView2 Runtime — в Windows 10/11 обычно уже установлен).
+
 ## Возможности
 
 - **Переключение аккаунтов в один клик** — атомарная замена `%USERPROFILE%\.codex\auth.json` (поддерживается переменная `CODEX_HOME`).
